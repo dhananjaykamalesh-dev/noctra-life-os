@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#10111c">
+ <meta name="description" content="Noctra is a free, private lifelong workspace anchored to your original Life Plan.">
+ <link rel="manifest" href="./manifest.webmanifest">
+ <link rel="icon" href="./icon.svg" type="image/svg+xml">
+ <link rel="apple-touch-icon" href="./icon-192.png">
+ <link rel="stylesheet" href="./style.css">
+ <title>Noctra — Life OS</title>
+</head>
+<body>
+ <div class="ambient" aria-hidden="true"></div>
+ <div class="shell">
+  <aside class="sidebar">
+   <a class="brand" href="#home" aria-label="Noctra home"><span class="mark">N</span><span><b>NOCTRA</b><small>LIFE OS</small></span></a>
+   <div class="side-label">WORKSPACE</div>
+   <nav id="nav" aria-label="Main navigation"></nav>
+   <div class="side-bottom"><span class="dot"></span> Private workspace <small>Stored on this device</small></div>
+  </aside>
+  <main>
+   <header><div><span class="eyebrow">NOCTRA / LIFE OS</span><span id="sectionName"></span></div><button class="secondary" data-go="archive">Transfer</button></header>
+   <div id="view" class="view"></div>
+  </main>
+ </div>
+ <input id="pdfFile" type="file" accept=".pdf,application/pdf" hidden>
+ <input id="backupFile" type="file" accept=".noctra,.hebi,.json,application/json" hidden>
+ <div id="toast" role="status" aria-live="polite"></div>
+ <script type="module" src="./app.js"></script>
+</body>
+</html>
